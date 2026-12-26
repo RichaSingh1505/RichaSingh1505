@@ -23,9 +23,6 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 
 ## 🛠️ Technical Expertise
 
-
-## 🛠️ Technical Expertise
-
 <h3>💻 Programming Languages</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,python" />
@@ -65,15 +62,16 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 
 <h3>📚 Domain Knowledge</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DBMS-Database%20Management-0D9488?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQL-Database%20Querying-4479A1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OS-Operating%20Systems-475569?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CN-Computer%20Networks-0891B2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Full--Stack%20Development-Software%20Engineering-6C63FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI%2FML-Basic%20Fundamentals-EA580C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DSA-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OOP-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DBMS-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OS-475569?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CN-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FSD-6C63FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%2FML-EA580C?style=for-the-badge" />
 </p>
+
 
 ---
 
@@ -206,18 +204,6 @@ Explore my other projects, experiments, and development work on GitHub.
 </td>
 </tr>
 </table>
-
----
-
-## ✨ More Projects
-
-Explore my GitHub repositories to discover more of my experiments, coursework, and development work.
-
-<div align="center">
-
-[![Explore Repositories](https://img.shields.io/badge/Explore-GitHub%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/richasingh1505?tab=repositories)
-
-</div>
 
 ---
 
