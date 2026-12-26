@@ -2,7 +2,7 @@
 <div align="center">
   <img width="100%" src="https://t4.ftcdn.net/jpg/06/01/11/43/360_F_601114325_3GbXWhDaBwEkEVja7TpySxwnuiYCdmf9.jpg" alt="Decorative profile banner background" />
   <h1>Richa Singh</h1>
-  <p><strong>Software Developer | Full-Stack Development | Artificial Intelligence &amp; Machine Learning (AI/ML) Enthusiast</strong></p>
+  <p><strong>Software Developer | Full-Stack Developer | Artificial Intelligence &amp; Machine Learning (AI/ML) Enthusiast</strong></p>
 </div>
 
 <!-- ===================== INTRODUCTION ===================== -->
