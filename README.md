@@ -40,14 +40,14 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 
 <h3>🔧 Tools & Technologies</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/Tableau-Visualization-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Thunder%20Client-API%20Testing-5B6CFF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Expo%20Go-Mobile%20Development-000020?style=for-the-badge&logo=expo&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL%20Workbench-Database%20Tool-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-Deployment-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
-  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-App%20Development-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/TABLEAU-VISUALIZATION-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/THUNDER_CLIENT-API_TESTING-5B6CFF?style=for-the-badge&logo=thunderclient&logoColor=white" />
+  <img src="https://img.shields.io/badge/EXPO_GO-MOBILE_DEVELOPMENT-000020?style=for-the-badge&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/MYSQL_WORKBENCH-DATABASE_TOOL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/RENDER-DEPLOYMENT-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATPLOTLIB-VISUALIZATION-11557C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SCIKIT--LEARN-MACHINE_LEARNING-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/STREAMLIT-APP_DEVELOPMENT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
 <h3>🧠 AI/ML & Technical Skills</h3>
