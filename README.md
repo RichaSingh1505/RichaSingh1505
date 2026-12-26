@@ -3,89 +3,63 @@
   <img width="100%" src="https://t4.ftcdn.net/jpg/06/01/11/43/360_F_601114325_3GbXWhDaBwEkEVja7TpySxwnuiYCdmf9.jpg" alt="Decorative profile banner background" />
   <h1>Richa Singh</h1>
   <p><strong>Software Developer | Full-Stack Developer | Artificial Intelligence &amp; Machine Learning (AI/ML) Enthusiast</strong></p>
-</div>
-
-<!-- ===================== INTRODUCTION ===================== -->
-
-## About Me
-
-Hi, I'm **Richa Singh**, a **Full-Stack Developer and AI Enthusiast** and Computer Science undergraduate at SRM IST (Class of 2027) who loves turning ideas into intuitive, impactful digital experiences. With industry experience from my internship at 50 Hertz Limited, I build web and mobile applications using the **MERN stack** and **React Native**, and apply **AI/ML** to real-world challenges like traffic prediction. I'm curious, always learning, and open to internship and placement opportunities where I can build things that matter.
-
----
-
-## Technical Expertise
-
-<p align="left"><em>A focused overview of the languages, frameworks, tools, and technical concepts I work with.</em></p>
-
-### Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B-284B63?style=flat&logo=cplusplus&logoColor=white" alt="C++" />&nbsp;
-  <img src="https://img.shields.io/badge/Python-284B63?style=flat&logo=python&logoColor=white" alt="Python" />
-</p>
-
-### Languages &amp; Frameworks
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-284B63?style=flat&logo=html5&logoColor=white" alt="HTML5" />&nbsp;
-  <img src="https://img.shields.io/badge/CSS3-284B63?style=flat&logo=css3&logoColor=white" alt="CSS3" />&nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-284B63?style=flat&logo=javascript&logoColor=white" alt="JavaScript" />&nbsp;
-  <img src="https://img.shields.io/badge/Bootstrap-284B63?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap" />&nbsp;
-  <img src="https://img.shields.io/badge/React.js-284B63?style=flat&logo=react&logoColor=white" alt="React.js" />&nbsp;
-  <img src="https://img.shields.io/badge/React_Native_(Expo)-284B63?style=flat&logo=expo&logoColor=white" alt="React Native (Expo)" />&nbsp;
-  <img src="https://img.shields.io/badge/Node.js-284B63?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />&nbsp;
-  <img src="https://img.shields.io/badge/Express.js-284B63?style=flat&logo=express&logoColor=white" alt="Express.js" />&nbsp;
-  <img src="https://img.shields.io/badge/REST_APIs-284B63?style=flat" alt="REST APIs" />&nbsp;
-  <img src="https://img.shields.io/badge/MySQL-284B63?style=flat&logo=mysql&logoColor=white" alt="MySQL" />&nbsp;
-  <img src="https://img.shields.io/badge/MongoDB-284B63?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />&nbsp;
-  <img src="https://img.shields.io/badge/Streamlit-284B63?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
-
-### Tools &amp; Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Git-284B63?style=flat&logo=git&logoColor=white" alt="Git" />&nbsp;
-  <img src="https://img.shields.io/badge/GitHub-284B63?style=flat&logo=github&logoColor=white" alt="GitHub" />&nbsp;
-  <img src="https://img.shields.io/badge/Tableau-284B63?style=flat&logo=tableau&logoColor=white" alt="Tableau" />&nbsp;
-  <img src="https://img.shields.io/badge/Postman-284B63?style=flat&logo=postman&logoColor=white" alt="Postman" />&nbsp;
-  <img src="https://img.shields.io/badge/Thunder_Client-284B63?style=flat" alt="Thunder Client" />&nbsp;
-  <img src="https://img.shields.io/badge/Expo_Go-284B63?style=flat&logo=expo&logoColor=white" alt="Expo Go" />&nbsp;
-  <img src="https://img.shields.io/badge/MySQL_Workbench-284B63?style=flat&logo=mysql&logoColor=white" alt="MySQL Workbench" />&nbsp;
-  <img src="https://img.shields.io/badge/Docker-284B63?style=flat&logo=docker&logoColor=white" alt="Docker" />&nbsp;
-  <img src="https://img.shields.io/badge/Vercel-284B63?style=flat&logo=vercel&logoColor=white" alt="Vercel" />&nbsp;
-  <img src="https://img.shields.io/badge/Render-284B63?style=flat&logo=render&logoColor=white" alt="Render" />&nbsp;
-  <img src="https://img.shields.io/badge/Matplotlib-284B63?style=flat" alt="Matplotlib" />&nbsp;
-  <img src="https://img.shields.io/badge/Scikit--Learn-284B63?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-</p>
-
-### Technical Skills
-
-<p>
-  <img src="https://img.shields.io/badge/OpenCV-284B63?style=flat&logo=opencv&logoColor=white" alt="OpenCV" />&nbsp;
-  <img src="https://img.shields.io/badge/YOLO-284B63?style=flat" alt="YOLO" />&nbsp;
-  <img src="https://img.shields.io/badge/Bi--LSTM-284B63?style=flat" alt="Bi-LSTM" />&nbsp;
-  <img src="https://img.shields.io/badge/GNN-284B63?style=flat" alt="GNN" />&nbsp;
-  <img src="https://img.shields.io/badge/Kalman_Filter-284B63?style=flat" alt="Kalman Filter" />&nbsp;
-  <img src="https://img.shields.io/badge/XGBoost-284B63?style=flat" alt="XGBoost" />
-</p>
-
-### Domain Knowledge
-
-<p>
-  <code>Data Structures &amp; Algorithms</code>&nbsp;&nbsp;
-  <code>Object-Oriented Programming</code>&nbsp;&nbsp;
-  <code>DBMS &amp; SQL</code>&nbsp;&nbsp;
-  <code>Operating Systems</code>&nbsp;&nbsp;
-  <code>Computer Networks</code>&nbsp;&nbsp;
-  <code>Full-Stack Development</code>&nbsp;&nbsp;
-  <code>Software Engineering</code>&nbsp;&nbsp;
-  <code>AI/ML</code>
-</p>
-
----
-
-## Featured Projects
-
+</div><!-- ===================== INTRODUCTION ===================== -->About Me
+Hi, I'm Richa Singh, a Full-Stack Developer and AI Enthusiast and Computer Science undergraduate at SRM IST (Class of 2027) who loves turning ideas into intuitive, impactful digital experiences. With industry experience from my internship at 50 Hertz Limited, I build web and mobile applications using the MERN stack and React Native, and apply AI/ML to real-world challenges like traffic prediction. I'm curious, always learning, and open to internship and placement opportunities where I can build things that matter.
+Technical Expertise
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Programming Languages</h3>
+      <p>
+        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      </p>
+      <h3>Languages &amp; Frameworks</h3>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
+        <img src="https://img.shields.io/badge/React_Native_(Expo)-20232A?style=flat-square&logo=expo&logoColor=white" alt="React Native Expo" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+        <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square" alt="REST APIs" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Tools &amp; Technologies</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+        <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+        <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+        <img src="https://img.shields.io/badge/Thunder_Client-6C47FF?style=flat-square" alt="Thunder Client" />
+        <img src="https://img.shields.io/badge/Expo_Go-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo Go" />
+        <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL Workbench" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+        <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=111111" alt="Render" />
+        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+      </p>
+      <h3>Technical Skills</h3>
+      <p>
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/badge/YOLO-111827?style=flat-square" alt="YOLO" />
+        <img src="https://img.shields.io/badge/Bi--LSTM-2563EB?style=flat-square" alt="Bi-LSTM" />
+        <img src="https://img.shields.io/badge/GNN-0F766E?style=flat-square" alt="GNN" />
+        <img src="https://img.shields.io/badge/Kalman_Filter-475569?style=flat-square" alt="Kalman Filter" />
+        <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square" alt="XGBoost" />
+      </p>
+    </td>
+  </tr>
+</table>Domain Knowledge
+Data Structures & Algorithms · Object-Oriented Programming · DBMS & SQL · Operating Systems · Computer Networks · Full-Stack Development · Software Engineering · AI/ML
+Featured Projects
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -111,32 +85,16 @@ Hi, I'm **Richa Singh**, a **Full-Stack Developer and AI Enthusiast** and Comput
       <a href="https://github.com/RichaSingh1505/EventHub"><img src="https://img.shields.io/badge/View_Repository-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View EventHub repository" /></a>
     </td>
   </tr>
-</table>
-
----
-
-## Experience
-
-**50 Hertz Limited** — Internship Experience  
+</table>Experience
+50 Hertz Limited — Internship Experience
 Applied development skills in a professional environment and gained industry exposure.
-
----
-
-## GitHub Activity
-
+GitHub Activity
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RichaSingh1505&show_icons=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=00000000" alt="Richa's GitHub statistics" />
   <img width="49%" src="https://streak-stats.demolab.com?user=RichaSingh1505&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&background=00000000" alt="Richa's GitHub contribution streak" />
   <br />
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=RichaSingh1505&bg_color=00000000&color=64748B&line=2563EB&point=1D4ED8&area=true&hide_border=true" alt="Richa's GitHub contribution activity graph" />
-</div>
-
-<!-- Contribution snake can be enabled later with a GitHub Actions workflow. -->
-
----
-
-## Let's Connect
-
+</div><!-- Contribution snake can be enabled later with a GitHub Actions workflow. -->Let's Connect
 <div align="center">
   <a href="https://www.linkedin.com/in/richa-singh-bbb944353/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://richasingh1505.github.io/Richa-Singh-Portfolio/">Portfolio</a> &nbsp; · &nbsp;
