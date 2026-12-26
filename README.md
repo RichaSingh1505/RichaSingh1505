@@ -46,6 +46,8 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
     <td align="center"><img src="https://skillicons.dev/icons?i=react" width="50"/><br/>React.js</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="50"/><br/>Node.js</td>
     <td align="center"><img src="https://skillicons.dev/icons?i=express" width="50"/><br/>Express.js</td>
+    <td><img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/></td>
+    <td><img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge"/></td>
   </tr>
 </table>
 
@@ -105,6 +107,8 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 <td><img src="https://img.shields.io/badge/AI%2FML-EA580C?style=for-the-badge"/></td>
 </tr>
 </table>
+
+<hr>
 
 <h2 align="left">🚀 Featured Projects</h2>
 
