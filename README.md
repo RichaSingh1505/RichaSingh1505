@@ -60,7 +60,60 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 
 ### 🔧 Tools & Technologies
 
-\<table>   \<tr>     \<td align="center">       \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" height="35"/>\<br/>Tableau     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Thunder_Client-333333?style=for-the-badge](https://img.shields.io/badge/Thunder_Client-333333?style=for-the-badge)" height="35"/>\<br/>Thunder Client     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge\&logo=expo\&logoColor=white)" height="35"/>\<br/>Expo Go     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" height="35"/>\<br/>MySQL Workbench     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" height="35"/>\<br/>Render     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" height="35"/>\<br/>Matplotlib     \</td>   \</tr>   \<tr>     \<td align="center">       \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" height="35"/>\<br/>Scikit-learn     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" height="35"/>\<br/>Streamlit     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" height="35"/>\<br/>Git     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" height="35"/>\<br/>GitHub     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" height="35"/>\<br/>Docker     \</td>     \<td align="center">       \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" height="35"/>\<br/>Vercel     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/><br/>
+      Tableau
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Thunder_Client-333333?style=for-the-badge"/><br/>
+      Thunder Client
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white"/><br/>
+      Expo Go
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/><br/>
+      MySQL Workbench
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/><br/>
+      Render
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/><br/>
+      Matplotlib
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/><br/>
+      Scikit-learn
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/><br/>
+      Streamlit
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/><br/>
+      Git
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/><br/>
+      GitHub
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/><br/>
+      Docker
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/><br/>
+      Vercel
+    </td>
+  </tr>
+</table>
 
 ### 🧠 AI/ML & Technical Skills
 
