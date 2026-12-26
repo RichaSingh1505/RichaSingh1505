@@ -20,75 +20,87 @@
 I'm a Software Developer with a strong focus on full-stack engineering, intelligent application development, and emerging technologies. As Artificial Intelligence continues to reshape the technology landscape, I am particularly interested in integrating AI-driven capabilities with robust software engineering to build scalable, efficient, and impactful solutions. My technical experience spans React.js, Node.js, Express.js, MongoDB, and MySQL, alongside practical exposure to AI/ML technologies such as YOLO, Bi-LSTM, Graph Neural Networks, XGBoost, and OpenCV. I am driven by problem-solving, continuous technical growth, and the development of innovative solutions that bridge software engineering and intelligent computing.
 
 ---
-
 ## 🛠️ Technical Expertise
 
 ### 💻 Programming Languages
-<p align="left">
-  <span>
-    <img src="https://skillicons.dev/icons?i=cpp" height="55" alt="C++" /><br/>
-    <sub>C++</sub>
-  </span>
-  &nbsp;&nbsp;&nbsp;
-  <span>
-    <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" /><br/>
-    <sub>Python</sub>
-  </span>
-</p>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=cpp" width="55"/><br/>C++
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python" width="55"/><br/>Python
+    </td>
+  </tr>
+</table>
 
 ### 🌐 Frontend & Backend
-<p align="left">
-  <span><img src="https://skillicons.dev/icons?i=html" height="55" alt="HTML" /><br/><sub>HTML</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=css" height="55" alt="CSS" /><br/><sub>CSS</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=js" height="55" alt="JavaScript" /><br/><sub>JavaScript</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=bootstrap" height="55" alt="Bootstrap" /><br/><sub>Bootstrap</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=react" height="55" alt="React.js" /><br/><sub>React.js</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=nodejs" height="55" alt="Node.js" /><br/><sub>Node.js</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=express" height="55" alt="Express.js" /><br/><sub>Express.js</sub></span>
-</p>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="50"/><br/>HTML</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="50"/><br/>CSS</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="50"/><br/>JavaScript</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=bootstrap" width="50"/><br/>Bootstrap</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=react" width="50"/><br/>React.js</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="50"/><br/>Node.js</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=express" width="50"/><br/>Express.js</td>
+  </tr>
+</table>
 
 ### 🗄️ Databases
-<p align="left">
-  <span><img src="https://skillicons.dev/icons?i=mysql" height="55" alt="MySQL" /><br/><sub>MySQL</sub></span>
-  &nbsp;&nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=mongodb" height="55" alt="MongoDB" /><br/><sub>MongoDB</sub></span>
-</p>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="55"/><br/>MySQL</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mongodb" width="55"/><br/>MongoDB</td>
+  </tr>
+</table>
 
 ### 🔧 Tools & Technologies
-<p align="left">
-  <span><img src="https://cdn.simpleicons.org/tableau/E97627" height="55" alt="Tableau" /><br/><sub>Tableau</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=postman" height="55" alt="Thunder Client" /><br/><sub>Thunder Client</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=expo" height="55" alt="Expo Go" /><br/><sub>Expo Go</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=mysql" height="55" alt="MySQL Workbench" /><br/><sub>MySQL Workbench</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://cdn.simpleicons.org/render/46E3B7" height="55" alt="Render" /><br/><sub>Render</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://cdn.simpleicons.org/matplotlib/11557C" height="55" alt="Matplotlib" /><br/><sub>Matplotlib</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="55" alt="Scikit-learn" /><br/><sub>Scikit-learn</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=streamlit" height="55" alt="Streamlit" /><br/><sub>Streamlit</sub></span>
-</p>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/tableau/E97627" width="50"/><br/>Tableau</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postman" width="50"/><br/>Thunder Client</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=expo" width="50"/><br/>Expo Go</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="50"/><br/>MySQL Workbench</td>
+    <td align="center"><img src="https://cdn.simpleicons.org/render/46E3B7" width="50"/><br/>Render</td>
+    <td align="center"><img src="https://cdn.simpleicons.org/matplotlib/11557C" width="50"/><br/>Matplotlib</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="50"/><br/>Scikit-learn</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=streamlit" width="50"/><br/>Streamlit</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="50"/><br/>Git</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="50"/><br/>GitHub</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=docker" width="50"/><br/>Docker</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vercel" width="50"/><br/>Vercel</td>
+  </tr>
+</table>
+
+### 🧠 AI/ML & Technical Skills
 
 <p align="left">
-  <span><img src="https://skillicons.dev/icons?i=git" height="55" alt="Git" /><br/><sub>Git</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=github" height="55" alt="GitHub" /><br/><sub>GitHub</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=docker" height="55" alt="Docker" /><br/><sub>Docker</sub></span>
-  &nbsp;&nbsp;
-  <span><img src="https://skillicons.dev/icons?i=vercel" height="55" alt="Vercel" /><br/><sub>Vercel</sub></span>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/YOLO-00C7B7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Bi--LSTM-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GNN-008080?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Kalman_Filter-607D8B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
 </p>
 
+### 📚 Domain Knowledge
+
+<p align="left">
+  <img src="https://img.shields.io/badge/DSA-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OOP-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DBMS-0D9488?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OS-475569?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CN-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI%2FML-EA580C?style=for-the-badge"/>
+</p>
 <h3>🧠 AI/ML & Technical Skills</h3>
 <p align="left">
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
