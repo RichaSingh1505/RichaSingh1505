@@ -26,26 +26,23 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 
 ## 🛠️ Technical Expertise
 
-**💻 Programming Languages**
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python&perline=10" />
-</div>
+<h3>💻 Programming Languages</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python" />
+</p>
 
-**🎨 Languages & Frameworks**
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,reactnative,nodejs,express&perline=10" />
-</div>
+<h3>🌐 Frontend & Backend</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nodejs,express" />
+</p>
 
-**🗄️ Databases**
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=10" />
-</div>
+<h3>🗄️ Databases</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
 
-**🔧 Tools & Technologies**
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vercel&perline=10" />
-</div>
-<div align="left">
+<h3>🔧 Tools & Technologies</h3>
+<p align="left">
   <img src="https://img.shields.io/badge/Tableau-Visualization-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Thunder%20Client-API%20Testing-5B6CFF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Expo%20Go-Mobile%20Development-000020?style=for-the-badge&logo=expo&logoColor=white" />
@@ -54,20 +51,20 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
   <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-App%20Development-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</div>
+</p>
 
-**🧠 AI/ML & Technical Skills**
-<div align="left">
+<h3>🧠 AI/ML & Technical Skills</h3>
+<p align="left">
   <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-00FFFF?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-00C7B7?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Bi--LSTM-Deep%20Learning-8A2BE2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GNN-Graph%20Neural%20Networks-008080?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Kalman%20Filter-State%20Estimation-607D8B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/XGBoost-Machine%20Learning-EC6B23?style=for-the-badge" />
-</div>
+</p>
 
-**📚 Domain Knowledge**
-<div align="left">
+<h3>📚 Domain Knowledge</h3>
+<p align="left">
   <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-2563EB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-7C3AED?style=for-the-badge" />
   <img src="https://img.shields.io/badge/DBMS-Database%20Management-0D9488?style=for-the-badge" />
@@ -76,62 +73,139 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
   <img src="https://img.shields.io/badge/CN-Computer%20Networks-0891B2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Full--Stack%20Development-Software%20Engineering-6C63FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI%2FML-Basic%20Fundamentals-EA580C?style=for-the-badge" />
-</div>
-
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🚦 Intelligent Traffic Prediction System
 
-**Real-time traffic prediction and monitoring using AI/ML**
+<h2 align="left">🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🚦 Intelligent Traffic Prediction System</h3>
+
+<strong>Real-time traffic prediction and monitoring using AI/ML</strong>
 
 A university research project combining vehicle detection, spatio-temporal modelling, and traffic-state estimation using video streams.
 
-**Tech:** Python, OpenCV, YOLO, Bi-LSTM, GNN, Kalman Filter, RTSP/IP
+<strong>Tech Stack</strong>
 
-[View Project Repositories](YOUR_TRAFFIC_PROJECT_LINK)
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Bi--LSTM-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/GNN-008080?style=flat-square"/>
+<img src="https://img.shields.io/badge/Kalman_Filter-607D8B?style=flat-square"/>
+</p>
 
-### 📈 Stock Price Prediction & Analytics Dashboard
+<a href="YOUR_TRAFFIC_PROJECT_LINK">🔗 View Project</a>
 
-**Stock analysis, technical indicators, and price forecasting**
+</td>
+<td width="50%" valign="top">
+
+<h3>📈 Stock Price Prediction & Analytics Dashboard</h3>
+
+<strong>Stock analysis, technical indicators, and price forecasting</strong>
 
 A Streamlit dashboard that retrieves Yahoo Finance data, visualises market trends, and compares regression models for forecasting.
 
-**Tech:** Python, Streamlit, Scikit-Learn, XGBoost, yfinance, Plotly, Pandas, NumPy
+<strong>Tech Stack</strong>
 
-[View Project Repositories](YOUR_STOCK_PROJECT_LINK)
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+</p>
 
-### 💰 Smart AI Expense Tracker & Budgeting App
+<a href="YOUR_STOCK_PROJECT_LINK">🔗 View Project</a>
 
-**Cross-platform expense tracking and spending insights**
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>💰 Smart AI Expense Tracker & Budgeting App</h3>
+
+<strong>Cross-platform expense tracking and spending insights</strong>
 
 A mobile app with expense entry, persistent transaction storage, rule-based expense categorisation, and spending recommendations.
 
-**Tech:** React Native, Expo, Node.js, Express.js, MongoDB, REST APIs
+<strong>Tech Stack</strong>
 
-[View Project Repositories](YOUR_EXPENSE_TRACKER_LINK)
+<p>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+</p>
 
-### 📊 Sales & Profitability Analysis Dashboard
+<a href="YOUR_EXPENSE_TRACKER_LINK">🔗 View Project</a>
 
-**Interactive business intelligence and sales analysis**
+</td>
+<td width="50%" valign="top">
 
-A Power BI dashboard exploring sales and profit across categories, sub-categories, and regions through KPIs, charts, and filters.
+<h3>📊 Sales & Profitability Analysis Dashboard</h3>
 
-**Tech:** Power BI, Excel
+<strong>Business insights and performance analysis</strong>
 
-[View Project Repositories](YOUR_SALES_DASHBOARD_LINK)
+An interactive dashboard built to analyse sales performance and profitability using data visualisation.
 
-### 🍽️ Smart Restaurant Table Booking & Management System
+<strong>Tech Stack</strong>
 
-**Full-stack restaurant reservation platform — Ongoing**
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+</p>
 
-A MERN-based system being developed with authentication, table availability, QR booking confirmation, and restaurant administration features.
+<a href="YOUR_SALES_DASHBOARD_LINK">🔗 View Project</a>
 
-**Tech:** MERN, REST APIs
+</td>
+</tr>
 
-[View Project Repositories](YOUR_RESTAURANT_PROJECT_LINK)
+<tr>
+<td width="50%" valign="top">
+
+<h3>🍽️ Smart Restaurant Table Booking & Management System</h3>
+
+<strong>Restaurant booking and table management platform</strong>
+
+An ongoing MERN-based project featuring authentication, table availability, QR booking confirmation, and admin management.
+
+<strong>Tech Stack</strong>
+
+<p>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+</p>
+
+<a href="YOUR_RESTAURANT_PROJECT_LINK">🔗 View Project</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>✨ More Projects</h3>
+
+Explore my other projects, experiments, and development work on GitHub.
+
+<br/>
+
+<a href="https://github.com/richasingh1505?tab=repositories">🔗 Explore All Repositories</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
