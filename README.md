@@ -4,7 +4,6 @@
 <div align="center">
   <img src="./assets/richa-header.png" width="100%" alt="Richa Singh - Software Developer"/>
 </div>
-
 <!-- ==================== TYPING SVG ==================== -->
 
 <div align="center">
