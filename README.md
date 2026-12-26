@@ -1,11 +1,7 @@
 <!-- ===================== PROFILE HEADER ===================== -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:142B4A,100:2563EB&height=190&section=header&text=Richa%20Singh&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descSize=15&descAlignY=68" alt="Richa Singh profile banner" />
-  <p>
-    <a href="https://www.linkedin.com/in/richa-singh-bbb944353/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://richasingh1505.github.io/Richa-Singh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="mailto:richansingh2266@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-475569?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
+  
 </div>
 
 <!-- ===================== INTRODUCTION ===================== -->
