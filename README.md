@@ -81,27 +81,30 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 
 ### 🧠 AI/ML & Technical Skills
 
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YOLO-00C7B7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Bi--LSTM-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/GNN-008080?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Kalman_Filter-607D8B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
-</p>
+<table>
+<tr>
+<td><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/></td>
+<td><img src="https://img.shields.io/badge/YOLO-00C7B7?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/Bi--LSTM-8A2BE2?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/GNN-008080?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/Kalman_Filter-607D8B?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/></td>
+</tr>
+</table>
 
 ### 📚 Domain Knowledge
 
-<p align="left">
-  <img src="https://img.shields.io/badge/DSA-2563EB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OOP-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/DBMS-0D9488?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OS-475569?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CN-0891B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI%2FML-EA580C?style=for-the-badge"/>
-</p>
----
+<table>
+<tr>
+<td><img src="https://img.shields.io/badge/DSA-2563EB?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/OOP-7C3AED?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/DBMS-0D9488?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/OS-475569?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/CN-0891B2?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/AI%2FML-EA580C?style=for-the-badge"/></td>
+</tr>
+</table>
 
 <h2 align="left">🚀 Featured Projects</h2>
 
