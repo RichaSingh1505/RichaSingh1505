@@ -134,7 +134,7 @@ A university research project combining vehicle detection, spatio-temporal model
 <img src="https://img.shields.io/badge/Kalman_Filter-607D8B?style=flat-square"/>
 </p>
 
-<a href="YOUR_TRAFFIC_PROJECT_LINK">🔗 View Project</a>
+<a href="https://github.com/RichaSingh1505/traffic-flow-prediction">🔗 View Project</a>
 
 </td>
 <td width="50%" valign="top">
@@ -156,7 +156,7 @@ A Streamlit dashboard that retrieves Yahoo Finance data, visualises market trend
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 </p>
 
-<a href="YOUR_STOCK_PROJECT_LINK">🔗 View Project</a>
+<a href="https://github.com/RichaSingh1505/Stock-Price-Prediction-Dashboard">🔗 View Project</a>
 
 </td>
 </tr>
@@ -180,7 +180,7 @@ A mobile app with expense entry, persistent transaction storage, rule-based expe
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 </p>
 
-<a href="YOUR_EXPENSE_TRACKER_LINK">🔗 View Project</a>
+<a href="https://github.com/RichaSingh1505/Smart-AI-Expense-Tracker-Budgeting-App">🔗 View Project</a>
 
 </td>
 <td width="50%" valign="top">
@@ -198,7 +198,7 @@ An interactive dashboard built to analyse sales performance and profitability us
 <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
 </p>
 
-<a href="YOUR_SALES_DASHBOARD_LINK">🔗 View Project</a>
+<a href="https://drive.google.com/file/d/1Wzw6B93_XGGH6w15s0cc33qqDydWRmKL/view?pli=1">🔗 View Project</a>
 
 </td>
 </tr>
@@ -220,8 +220,6 @@ An ongoing MERN-based project featuring authentication, table availability, QR b
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
 </p>
-
-<a href="YOUR_RESTAURANT_PROJECT_LINK">🔗 View Project</a>
 
 </td>
 <td width="50%" valign="top">
