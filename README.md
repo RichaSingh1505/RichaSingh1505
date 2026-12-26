@@ -1,10 +1,15 @@
-<div align="left">
 
-# Hi, I'm Richa Singh 👋
+<!-- ==================== HEADER ==================== -->
 
-### Software Developer  |  Full-Stack Developer  |  Artificial Intelligence & Machine Learning (AI/ML) Enthusiast
+<div align="center">
+  <img src="./assets/richa-header.png" width="100%" alt="Richa Singh - Software Developer"/>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&left=true&vCenter=true&width=780&lines=Building+reliable+software+and+intelligent+solutions;Exploring+Full-Stack+Development+and+AI%2FML;Turning+ideas+and+data+into+useful+products" alt="Typing SVG" />
+<!-- ==================== TYPING SVG ==================== -->
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&lines=Engineering+Intelligent+Solutions+with+AI+%26+Code;Designing+and+Developing+Scalable+Full-Stack+Applications;Exploring+Artificial+Intelligence+%26+Emerging+Technologies;Transforming+Innovative+Ideas+into+Real-World+Solutions)](https://git.io/typing-svg)
 
 </div>
 
@@ -12,171 +17,140 @@
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology, Delhi-NCR Campus**, with a strong interest in software engineering, full-stack development, and Artificial Intelligence.
-
-- 🎓 **B.Tech, Computer Science and Engineering (CORE)** — CGPA: **9.02/10**
-- 💻 Hands-on industry experience as a **Node.js Web Development Intern at 50 Hertz Limited**
-- 🧠 Interested in building full-stack applications and exploring AI/ML techniques, including **Bi-LSTM, GNN, YOLO, and XGBoost**
-- 🚦 Worked on a university research project focused on real-time traffic prediction and monitoring
-- 📄 Research paper submitted to **IEEE CHANDICON 2026**
-- 🌱 Currently strengthening my software development, problem-solving, and AI/ML skills
+I'm a Software Developer with a strong focus on full-stack engineering, intelligent application development, and emerging technologies. As Artificial Intelligence continues to reshape the technology landscape, I am particularly interested in integrating AI-driven capabilities with robust software engineering to build scalable, efficient, and impactful solutions. My technical experience spans React.js, Node.js, Express.js, MongoDB, and MySQL, alongside practical exposure to AI/ML technologies such as YOLO, Bi-LSTM, Graph Neural Networks, XGBoost, and OpenCV. I am driven by problem-solving, continuous technical growth, and the development of innovative solutions that bridge software engineering and intelligent computing.
 
 ---
 
 ## 🛠️ Technical Expertise
 
-### 🎨 Frontend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" alt="HTML, CSS, JavaScript, Bootstrap, React.js" />
-</p>
+**🎨 Frontend Development**
 
-### ⚙️ Backend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js" />
-  <img src="https://img.shields.io/badge/REST%20APIs-20232A?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-</p>
+HTML, CSS, JavaScript, Bootstrap, React.js
 
-### 🗄️ Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB" />
-</p>
+**⚙️ Backend Development**
 
-### 🧠 Programming Languages & DSA
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python" alt="C++ and Python" />
-  <img src="https://img.shields.io/badge/DSA-20232A?style=for-the-badge" alt="Data Structures and Algorithms" />
-  <img src="https://img.shields.io/badge/OOP-20232A?style=for-the-badge" alt="Object-Oriented Programming" />
-</p>
+Node.js and Express.js REST APIs
 
-### 🤖 AI, Machine Learning & Data Analytics
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=opencv,sklearn" alt="OpenCV and Scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-20232A?style=for-the-badge&logo=x&logoColor=white" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/Bi--LSTM-20232A?style=for-the-badge" alt="Bi-LSTM" />
-  <img src="https://img.shields.io/badge/GNN-20232A?style=for-the-badge" alt="Graph Neural Networks" />
-  <img src="https://img.shields.io/badge/YOLO-20232A?style=for-the-badge" alt="YOLO" />
-  <img src="https://img.shields.io/badge/Kalman%20Filter-20232A?style=for-the-badge" alt="Kalman Filter" />
-  <img src="https://img.shields.io/badge/Power%20BI-Basic-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI Basic" />
-  <img src="https://img.shields.io/badge/Tableau-20232A?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Matplotlib-20232A?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Streamlit-20232A?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Excel-20232A?style=for-the-badge&logo=microsoftexcel&logoColor=217346" alt="Excel" />
-</p>
+**🗄️ Databases**
 
-### 🧰 Tools & Platforms
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vercel" alt="Git, GitHub, Postman, Docker, Vercel" />
-  <img src="https://img.shields.io/badge/Thunder%20Client-20232A?style=for-the-badge" alt="Thunder Client" />
-  <img src="https://img.shields.io/badge/Expo%20Go-20232A?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Go" />
-  <img src="https://img.shields.io/badge/MySQL%20Workbench-20232A?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench" />
-  <img src="https://img.shields.io/badge/Render-20232A?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-</p>
+MySQL and MongoDB
 
-### 📚 Core Computer Science
-<p align="left">
-  <img src="https://img.shields.io/badge/DBMS-20232A?style=for-the-badge" alt="DBMS" />
-  <img src="https://img.shields.io/badge/SQL-20232A?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/Operating%20Systems-20232A?style=for-the-badge" alt="Operating Systems" />
-  <img src="https://img.shields.io/badge/Computer%20Networks-20232A?style=for-the-badge" alt="Computer Networks" />
-  <img src="https://img.shields.io/badge/Software%20Engineering-20232A?style=for-the-badge" alt="Software Engineering" />
-  <img src="https://img.shields.io/badge/AI%2FML%20Fundamentals-20232A?style=for-the-badge" alt="AI/ML Fundamentals" />
-</p>
+**🧠 Programming Languages & DSA**
+
+C++, Python, Data Structures and Algorithms, Object-Oriented Programming
+
+**🤖 AI, Machine Learning & Data Analytics**
+
+OpenCV, Scikit-learn, XGBoost, Bi-LSTM, Graph Neural Networks, YOLO, Kalman Filter, Power BI, Basic Tableau, Matplotlib, Streamlit, Excel
+
+**🧰 Tools & Platforms**
+
+Git, GitHub, Postman, Docker, Vercel, Thunder Client, Expo Go, MySQL Workbench, Render
+
+**📚 Core Computer Science**
+
+DBMS, SQL, Operating Systems, Computer Networks, Software Engineering, AI/ML Fundamentals
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚦 Intelligent Traffic Prediction System</h3>
-      <strong>Real-time traffic prediction and monitoring using AI/ML</strong>
-      <p>A university research project combining vehicle detection, spatio-temporal modelling, and traffic-state estimation using video streams.</p>
-      <p><strong>Tech:</strong> <code>Python</code> <code>OpenCV</code> <code>YOLO</code> <code>Bi-LSTM</code> <code>GNN</code> <code>Kalman Filter</code> <code>RTSP/IP</code></p>
-      <a href="https://github.com/RichaSingh1505?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View project repositories"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 Stock Price Prediction & Analytics Dashboard</h3>
-      <strong>Stock analysis, technical indicators, and price forecasting</strong>
-      <p>A Streamlit dashboard that retrieves Yahoo Finance data, visualises market trends, and compares regression models for forecasting.</p>
-      <p><strong>Tech:</strong> <code>Python</code> <code>Streamlit</code> <code>Scikit-Learn</code> <code>XGBoost</code> <code>yfinance</code> <code>Plotly</code> <code>Pandas</code> <code>NumPy</code></p>
-      <a href="https://github.com/RichaSingh1505?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View project repositories"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💰 Smart AI Expense Tracker & Budgeting App</h3>
-      <strong>Cross-platform expense tracking and spending insights</strong>
-      <p>A mobile app with expense entry, persistent transaction storage, rule-based expense categorisation, and spending recommendations.</p>
-      <p><strong>Tech:</strong> <code>React Native</code> <code>Expo</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>REST APIs</code></p>
-      <a href="https://github.com/RichaSingh1505?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View project repositories"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Sales & Profitability Analysis Dashboard</h3>
-      <strong>Interactive business intelligence and sales analysis</strong>
-      <p>A Power BI dashboard exploring sales and profit across categories, sub-categories, and regions through KPIs, charts, and filters.</p>
-      <p><strong>Tech:</strong> <code>Power BI</code> <code>Excel</code></p>
-      <a href="https://github.com/RichaSingh1505?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View project repositories"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍽️ Smart Restaurant Table Booking & Management System</h3>
-      <strong>Full-stack restaurant reservation platform — Ongoing</strong>
-      <p>A MERN-based system being developed with authentication, table availability, QR booking confirmation, and restaurant administration features.</p>
-      <p><strong>Tech:</strong> <code>MERN</code> <code>REST APIs</code></p>
-      <a href="https://github.com/RichaSingh1505?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View project repositories"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✨ More Projects</h3>
-      <strong>Explore my GitHub repositories</strong>
-      <p>Discover more of my experiments, coursework, and development work.</p>
-      <a href="https://github.com/RichaSingh1505?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
-    </td>
-  </tr>
-</table>
+### 🚦 Intelligent Traffic Prediction System
+
+**Real-time traffic prediction and monitoring using AI/ML**
+
+A university research project combining vehicle detection, spatio-temporal modelling, and traffic-state estimation using video streams.
+
+**Tech:** Python, OpenCV, YOLO, Bi-LSTM, GNN, Kalman Filter, RTSP/IP
+
+[View Project Repositories](YOUR_TRAFFIC_PROJECT_LINK)
+
+### 📈 Stock Price Prediction & Analytics Dashboard
+
+**Stock analysis, technical indicators, and price forecasting**
+
+A Streamlit dashboard that retrieves Yahoo Finance data, visualises market trends, and compares regression models for forecasting.
+
+**Tech:** Python, Streamlit, Scikit-Learn, XGBoost, yfinance, Plotly, Pandas, NumPy
+
+[View Project Repositories](YOUR_STOCK_PROJECT_LINK)
+
+### 💰 Smart AI Expense Tracker & Budgeting App
+
+**Cross-platform expense tracking and spending insights**
+
+A mobile app with expense entry, persistent transaction storage, rule-based expense categorisation, and spending recommendations.
+
+**Tech:** React Native, Expo, Node.js, Express.js, MongoDB, REST APIs
+
+[View Project Repositories](YOUR_EXPENSE_TRACKER_LINK)
+
+### 📊 Sales & Profitability Analysis Dashboard
+
+**Interactive business intelligence and sales analysis**
+
+A Power BI dashboard exploring sales and profit across categories, sub-categories, and regions through KPIs, charts, and filters.
+
+**Tech:** Power BI, Excel
+
+[View Project Repositories](YOUR_SALES_DASHBOARD_LINK)
+
+### 🍽️ Smart Restaurant Table Booking & Management System
+
+**Full-stack restaurant reservation platform — Ongoing**
+
+A MERN-based system being developed with authentication, table availability, QR booking confirmation, and restaurant administration features.
+
+**Tech:** MERN, REST APIs
+
+[View Project Repositories](YOUR_RESTAURANT_PROJECT_LINK)
+
+---
+
+## ✨ More Projects
+
+Explore my GitHub repositories to discover more of my experiments, coursework, and development work.
+
+<div align="center">
+
+[![Explore Repositories](https://img.shields.io/badge/Explore-GitHub%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/richasingh1505?tab=repositories)
+
+</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <a href="https://github.com/RichaSingh1505">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=RichaSingh1505&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9" alt="Richa's GitHub Stats" />
-  </a>
-  <a href="https://github.com/RichaSingh1505">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RichaSingh1505&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Most Used Languages" />
-  </a>
-  <br/><br/>
-  <img width="75%" src="https://streak-stats.demolab.com?user=RichaSingh1505&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak Statistics" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=richasingh1505&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richasingh1505&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=richasingh1505&theme=tokyonight&hide_border=true"/>
+
 </div>
-
----
-
-## 🏅 Additional Information
-
-- **Languages:** English (Native Proficiency), Hindi (Native Proficiency), French (Elementary Proficiency)
-- **Volunteering:** Volunteer — Gift a Smile Foundation
-- **Research:** University research project on intelligent traffic prediction; paper submitted to IEEE CHANDICON 2026
 
 ---
 
 ## 📫 Let's Connect
 
-<p align="center">
-  💼 <strong>Open to Full-Stack (MERN) Internships & SDE Opportunities</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/richa-singh-bbb944353/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:richansingh2266@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://richasingh1505.github.io/Richa-Singh-Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richa-singh-bbb944353/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:richansingh2266@gmail.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://richasingh1505.github.io/Richa-Singh-Portfolio/)
+
+</div>
 
 ---
 
 <div align="center">
 
-*“The future belongs to those who turn intelligence into impact — building technology that thinks further, works smarter, and makes a difference.”*
+*"Building technology that thinks further, works smarter, and creates meaningful impact."*
 
 </div>
