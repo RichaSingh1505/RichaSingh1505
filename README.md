@@ -45,7 +45,7 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
   <img src="https://img.shields.io/badge/EXPO_GO-MOBILE_DEVELOPMENT-000020?style=for-the-badge&logo=expo&logoColor=white" />
   <img src="https://img.shields.io/badge/MYSQL_WORKBENCH-DATABASE_TOOL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/RENDER-DEPLOYMENT-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/MATPLOTLIB-VISUALIZATION-11557C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATPLOTLIB-VISUALIZATION-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
   <img src="https://img.shields.io/badge/SCIKIT--LEARN-MACHINE_LEARNING-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/STREAMLIT-APP_DEVELOPMENT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
