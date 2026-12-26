@@ -70,6 +70,7 @@ I'm a Software Developer with a strong focus on full-stack engineering, intellig
 <td><img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/></td>
 <td><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/></td>
 <td><img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/></td>
+<td><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/></td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/></td>
